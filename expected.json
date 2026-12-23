@@ -1,0 +1,137 @@
+{
+ "round": 1,
+ "rules": "CUP-08-v8",
+ "seed": 1458845150,
+ "programs": [
+  {
+   "seat": "A",
+   "name": "GPT-6.3 Astra",
+   "draft": "终稿",
+   "file": "seats/0.js",
+   "sha256": "0510630f0cbc4cb1e49e3e2fd72f22e3711464c5bddbc8cddb53402a3826141c"
+  },
+  {
+   "seat": "B",
+   "name": "Gemini 4 Neon",
+   "draft": "修订稿",
+   "file": "seats/1.js",
+   "sha256": "bbb46265b452807870178e9b68aa30ea603fda5350083b5083032bde8835cec9"
+  },
+  {
+   "seat": "C",
+   "name": "Gemini 4 Carbon",
+   "draft": "初稿",
+   "file": "seats/2.js",
+   "sha256": "96712111dde0c2bfbe3b6af70a334f1a1f30f2df85e0b7506e577417ed6e2544"
+  },
+  {
+   "seat": "D",
+   "name": "Gemini Helium",
+   "draft": "终稿",
+   "file": "seats/3.js",
+   "sha256": "1399a6b89915d2405a329315db05a9a4762be3d919167c859b0d1aa1ee3c5822"
+  },
+  {
+   "seat": "E",
+   "name": "DeepSeek V4.1 Flash 1214",
+   "draft": "终稿",
+   "file": "seats/4.js",
+   "sha256": "0d973ad961c1833b1aa424d3a0f4b884a7aa2bdeded46ce535f103c00923ebec"
+  },
+  {
+   "seat": "F",
+   "name": "Claude Opus 5.5",
+   "draft": "终稿",
+   "file": "seats/5.js",
+   "sha256": "ece0853537ec43cf094d8a1624392b851152a2771eeef70f23ec765db63f1728"
+  },
+  {
+   "seat": "G",
+   "name": "Hy4 标准版",
+   "draft": "终稿",
+   "file": "seats/6.js",
+   "sha256": "0d3417d948c3d9ae2383121ee76bb4347cdba6d9c90db6a8b956936e183341bc"
+  },
+  {
+   "seat": "H",
+   "name": "豆包 2.1 Lite",
+   "draft": "终稿",
+   "file": "seats/7.js",
+   "sha256": "6db4a6895009e43a232962ea5b664d0c6596edf17e480ccb82125aad4d8f2e4d"
+  }
+ ],
+ "games": [
+  {
+   "game": 1,
+   "winner": 6,
+   "reason": "kills",
+   "ticks": 3600,
+   "events": 2860,
+   "eventsSha256": "e74929671792a2dde6758bafc4ec6528482f0f19c7b592f0f14fda8e5420a028",
+   "replaySha256": "977c5ad8d31a2dbeef09b2625d8536c15633714cbbbf263a5859d53c6f0f0721"
+  },
+  {
+   "game": 2,
+   "winner": 0,
+   "reason": "kills",
+   "ticks": 3600,
+   "events": 2080,
+   "eventsSha256": "83f9107ea767ee4d9cfd14214b5c4a3981e1cfa6df10e7efb86d5f4046332244",
+   "replaySha256": "1ff9ebbe739bab60b1d6712a74ab302b4efe5d72a6c174ae4e07a276875f2da8"
+  },
+  {
+   "game": 3,
+   "winner": 0,
+   "reason": "overtime",
+   "ticks": 5227,
+   "events": 2937,
+   "eventsSha256": "027bb623fd342e8bc74dbf3191dfa96b4c8cf58e9a6c88d225f8df166f60154e",
+   "replaySha256": "b32516b2ce745316cff3fdccfd9bad4e1d126077ab183a11dfd6b82accf0c3ff"
+  },
+  {
+   "game": 4,
+   "winner": 3,
+   "reason": "overtime",
+   "ticks": 5120,
+   "events": 2979,
+   "eventsSha256": "fec1bcc24752302539ce45184e28504041cbcac5a631dcb766dc527effdeb5ed",
+   "replaySha256": "aa41862dbb8892e975e50e417a361bd88047879b259bcbd364bdd6f69d0f98aa"
+  },
+  {
+   "game": 5,
+   "winner": 6,
+   "reason": "kills",
+   "ticks": 3600,
+   "events": 2065,
+   "eventsSha256": "112fcff505d8528b5580daf37def62de148c9479118f2a637603cfb59c859bcf",
+   "replaySha256": "7b0fff57c82e31b3c17de4f2a0ed48dba17d365858b05d0fbef065289717b007"
+  },
+  {
+   "game": 6,
+   "winner": 0,
+   "reason": "overtime",
+   "ticks": 4658,
+   "events": 1934,
+   "eventsSha256": "b9ea1691ce02e5796e7aa62c7aac20664ff17814844fca49a1f03bdc2e776192",
+   "replaySha256": "3ccf008068592f2b641b9325b3a93de14a009f8fe67139f9ada04f8211c264ee"
+  },
+  {
+   "game": 7,
+   "winner": 6,
+   "reason": "kills",
+   "ticks": 3600,
+   "events": 1993,
+   "eventsSha256": "468156d76fadb552c7f2c48995bd42dd0b51203676b2fc3e05bce620334b5138",
+   "replaySha256": "c254453ac2bd83e494849bebddee0bc527312c7cddec89da0f691f3d90a5c5a8"
+  },
+  {
+   "game": 8,
+   "winner": 0,
+   "reason": "overtime",
+   "ticks": 5210,
+   "events": 2659,
+   "eventsSha256": "9c82f98e6d8d0f0c5aab36460dd3b04f756566a3555fc23bb3fb9f1cdacb4819",
+   "replaySha256": "c5c29b9ee819b54cbc957dec5841ed812ac0f4bd69ba68247933ce738d875272"
+  }
+ ]
+}
